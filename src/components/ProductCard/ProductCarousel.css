@@ -1,0 +1,97 @@
+.ml-carousel {
+  width: 100%;
+  font-family: "Proxima Nova", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.ml-carousel__stage {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ml-carousel__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.ml-carousel__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.ml-carousel__see-all {
+  font-size: 14px;
+  color: #3483fa;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ml-carousel__stage {
+  position: relative;
+}
+
+.ml-carousel__track {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 8px;
+  padding-inline: min(12vw, 16px);
+  scroll-snap-type: x proximity;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ml-carousel__item {
+  flex: 0 0 auto;
+  width: min(280px, 90vw);
+  scroll-snap-align: center;
+  margin-right: 8px;
+}
+
+.ml-carousel__track {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 4px;
+}
+
+
+.ml-carousel__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #111;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.ml-carousel__arrow--prev {
+  left: 12px;
+}
+
+.ml-carousel__arrow--next {
+  right: 12px;
+}
+
+.ml-carousel__arrow--hidden {
+  visibility: hidden;
+}

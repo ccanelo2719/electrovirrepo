@@ -1,0 +1,350 @@
+
+.ml-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+  cursor: pointer;
+  font-family: "Proxima Nova", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  width: 100%;
+  max-width: 280px;
+  min-width: 220px;
+  min-height: 380px;
+}
+
+.ml-card:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+/* ── Badge ── */
+.ml-card__badge {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  z-index: 2;
+  background: #3483fa;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 2px 8px 2px 6px;
+  border-radius: 0 4px 4px 0;
+  text-transform: uppercase;
+}
+
+.ml-card__badge--featured {
+  background: #ff7733;
+}
+
+/* ── Image ── */
+.ml-card__image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #f5f5f5;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ml-card__image {
+  object-fit: contain;
+  padding: 12px;
+  transition: transform 0.25s ease;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.ml-card:hover .ml-card__image {
+  transform: scale(1.04);
+}
+
+/* ── Body ── */
+.ml-card__body {
+  padding: 10px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+
+.ml-card__condition {
+  font-size: 11px;
+  color: #999;
+  text-transform: capitalize;
+}
+
+.ml-card__title {
+  font-size: 14px;
+  font-weight: 400;
+  color: #333;
+  line-height: 1.35;
+  margin: 2px 0 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ── Pricing ── */
+.ml-card__pricing {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.ml-card__original-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ml-card__original-price {
+  font-size: 12px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.ml-card__discount {
+  font-size: 12px;
+  font-weight: 600;
+  color: #00a650;
+}
+
+.ml-card__price {
+  font-size: 22px;
+  font-weight: 300;
+  color: #333;
+  letter-spacing: -0.3px;
+  line-height: 1.1;
+}
+
+.ml-card__installments {
+  font-size: 12px;
+  color: #333;
+  margin-top: 1px;
+}
+
+.ml-card__interest-free {
+  color: #00a650;
+  font-weight: 600;
+}
+
+/* ── Shipping ── */
+.ml-card__shipping {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #00a650;
+  margin-top: 4px;
+}
+
+.ml-card__shipping-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* ── Rating ── */
+.ml-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.ml-card__stars {
+  display: flex;
+  gap: 1px;
+}
+
+.ml-star {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.ml-star--filled {
+  color: #3483fa;
+}
+
+.ml-star--half {
+  color: #3483fa;
+  opacity: 0.5;
+}
+
+.ml-star--empty {
+  color: #ccc;
+}
+
+.ml-card__rating-count {
+  font-size: 11px;
+  color: #999;
+}
+
+/* ── Seller ── */
+.ml-card__seller {
+  font-size: 11px;
+  color: #999;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ══════════════════════════════════════
+   ProductCardGrid — layout responsivo
+   ══════════════════════════════════════ */
+.ml-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+  justify-items: center;
+}
+
+@media (max-width: 480px) {
+  .ml-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .ml-card__price {
+    font-size: 18px;
+  }
+}
+
+
+
+:global(.ml-carousel__see-all) {
+  font-size: 14px;
+  color: #3483fa;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+:global(.ml-carousel__see-all:hover) {
+  text-decoration: underline;
+}
+
+/* ── Stage: arrows + track ── */
+:global(.ml-carousel__stage) {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Track ── */
+:global(.ml-carousel__track) {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* IE/Edge */
+  cursor: grab;
+  user-select: none;
+  /* Padding lateral para que las flechas no solapen las cards */
+  padding: 4px 2px 8px;
+}
+
+:global(.ml-carousel__track::-webkit-scrollbar) {
+  display: none;
+}
+
+:global(.ml-carousel__track:active) {
+  cursor: grabbing;
+}
+
+/* ── Item ── */
+:global(.ml-carousel__item) {
+  flex: 0 0 220px;
+  scroll-snap-align: start;
+  min-width: 0;
+}
+
+/* ── Arrows ── */
+:global(.ml-carousel__arrow) {
+  position: absolute;
+  z-index: 10;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, opacity 0.2s ease, transform 0.15s ease;
+  padding: 0;
+}
+
+:global(.ml-carousel__arrow svg) {
+  width: 18px;
+  height: 18px;
+  color: #333;
+  flex-shrink: 0;
+}
+
+:global(.ml-carousel__arrow:hover) {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+:global(.ml-carousel__arrow:active) {
+  transform: translateY(-50%) scale(0.94);
+}
+
+:global(.ml-carousel__arrow--prev) {
+  left: -18px;
+}
+
+:global(.ml-carousel__arrow--next) {
+  right: -18px;
+}
+
+:global(.ml-carousel__arrow--hidden) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ── Responsivo ── */
+@media (max-width: 768px) {
+  :global(.ml-carousel__arrow) {
+    display: none;   /* en mobile se usa swipe */
+  }
+
+  :global(.ml-carousel__track) {
+    gap: 8px;
+  }
+
+  :global(.ml-carousel__item) {
+    flex: 0 0 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  :global(.ml-carousel__item) {
+    flex: 0 0 148px;
+  }
+
+  :global(.ml-carousel__title) {
+    font-size: 16px;
+  }
+}

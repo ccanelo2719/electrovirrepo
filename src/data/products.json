@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "title": "Lámpara LED 60W Blanca",
+    "price": 4500,
+    "originalPrice": 6000,
+    "discountPercent": 25,
+    "image": "/images/hero/hero-image.jpg",
+    "href": "/product/1",
+    "freeShipping": true,
+    "rating": { "score": 4.5, "count": 128 },
+    "condition": "new",
+    "seller": "ElectroVir",
+    "badge": "MÁS VENDIDO"
+  },
+  {
+    "id": 2,
+    "title": "Cable UV 2.5mm Rojo",
+    "price": 3200,
+    "originalPrice": 4000,
+    "discountPercent": 20,
+    "image": "/images/hero/hero-image.jpg",
+    "href": "/product/2",
+    "freeShipping": true,
+    "rating": { "score": 4, "count": 95 },
+    "condition": "new",
+    "seller": "ElectroVir"
+  },
+  {
+    "id": 3,
+    "title": "Panel Solar 100W",
+    "price": 15000,
+    "originalPrice": 18000,
+    "discountPercent": 17,
+    "image": "/images/hero/hero-image.jpg",
+    "href": "/product/3",
+    "freeShipping": false,
+    "installments": { "count": 12, "amount": 1250, "interestFree": true },
+    "rating": { "score": 5, "count": 42 },
+    "condition": "new",
+    "seller": "ElectroVir",
+    "badge": "OFERTA DEL DÍA"
+  },
+  {
+    "id": 4,
+    "title": "Interruptor Doble Blanco",
+    "price": 850,
+    "image": "/images/hero/hero-image.jpg",
+    "href": "/product/4",
+    "freeShipping": true,
+    "rating": { "score": 4.5, "count": 203 },
+    "condition": "new",
+    "seller": "ElectroVir"
+  }
+]
