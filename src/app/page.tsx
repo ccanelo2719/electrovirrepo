@@ -38,7 +38,10 @@ export default function Home() {
           <ProductCarousel products={products as any} />
         </div>
       </section>
-      <Contact />
+      <section id="contacto"> {/* Aquí llega Contacto */}
+        <Contact/>
+      </section>
+      
     </>
   );
 }
